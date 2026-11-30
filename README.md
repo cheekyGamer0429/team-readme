@@ -1,6 +1,6 @@
 # El Goats
 ## About
-This repository is for our branching and merge conflict activity.
+We are Jeremy Aaron J. Cruz and John German Ethann T. Domingo.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
