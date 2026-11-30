@@ -1,4 +1,11 @@
 # El Goats
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
 ## About
 We are Jeremy Aaron J. Cruz and John German Ethann T. Domingo. This course is Computer Science 3, we are from 9-Cesium, and our instructor is Sir Kyle M. Enorio.
 ## Members
@@ -6,7 +13,7 @@ We are Jeremy Aaron J. Cruz and John German Ethann T. Domingo. This course is Co
 | --- | --- | --- |
 | Jeremy Aaron J. Cruz | Student A | [cheekyGamer0429](https://github.com/cheekyGamer0429) |
 | John German Ethann T. Domingo | Student B | [jgetdomingo30-tech](https://github.com/jgetdomingo30-tech) |
-## Tools
+## Tools We Use
 - GitHub
 - Google Drive
 - Messenger
