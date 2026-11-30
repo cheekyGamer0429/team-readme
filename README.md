@@ -1,6 +1,6 @@
 # El Goats
 ## About
-This repository is for our branching and merge conflict activity.
+This course is Computer Science 3, we are from 9-Cesium, and our instructor is Sir Kyle M. Enorio.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
