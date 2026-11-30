@@ -8,3 +8,7 @@ This repository is for our branching and merge conflict activity.
 | John German Ethann T. Domingo | Student B | [jgetdomingo30-tech](https://github.com/jgetdomingo30-tech) |
 ## Contact
 Ask us questions through the Issues tab.
+## Learning Goals
+- Learn how to collaborate with other peoples' code
+- Learn to work **efficiently** with others
+- Learn to avoid conflicts when coding with another person
