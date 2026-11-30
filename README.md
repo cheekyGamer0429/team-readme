@@ -6,6 +6,10 @@ We are Jeremy Aaron J. Cruz and John German Ethann T. Domingo. This course is Co
 | --- | --- | --- |
 | Jeremy Aaron J. Cruz | Student A | [cheekyGamer0429](https://github.com/cheekyGamer0429) |
 | John German Ethann T. Domingo | Student B | [jgetdomingo30-tech](https://github.com/jgetdomingo30-tech) |
+## Tools
+- GitHub
+- Google Drive
+- Messenger
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
