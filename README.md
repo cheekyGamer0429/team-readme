@@ -6,6 +6,14 @@ We are Jeremy Aaron J. Cruz and John German Ethann T. Domingo. This course is Co
 | --- | --- | --- |
 | Jeremy Aaron J. Cruz | Student A | [cheekyGamer0429](https://github.com/cheekyGamer0429) |
 | John German Ethann T. Domingo | Student B | [jgetdomingo30-tech](https://github.com/jgetdomingo30-tech) |
+## Meeting Schedule
+| Day | Meeting Time |
+| --- | --- |
+| Monday | 7:00 A.M - 12:00 P.M |
+| Tuesday | 7:00 A.M - 12:00 P.M |
+| Wednesday | 7:00 A.M - 12:00 P.M |
+| Thursday | 7:00 A.M - 12:00 P.M |
+| Friday | 7:00 A.M - 12:00 P.M |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
